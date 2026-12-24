@@ -2,9 +2,9 @@
 
 aws_region  = "ap-south-1"
 environment = "dev"
-application = "cdec-alpha-terraform-state-pb0608-sl"
+application = "cdec-alpha-terraform-state-pb0608-ssl"
 
-acm_certificate_arn = "arn:aws:acm:us-east-1:648004701035:certificate/6761adad-55db-4e5e-9367-c7a17ffde15b"
+acm_certificate_arn = "arn:aws:acm:ap-south-1:478825889470:certificate/fcaef5c6-f2be-4163-b05a-80c3ba47f910"
 
 # Use a domain you own — example.com is reserved by AWS and will fail
 dns_zone_name   = "cloudnexa.sbs"
